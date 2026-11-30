@@ -1,1 +1,1 @@
-# Element-Media
+Public media for Element Education social posts.
